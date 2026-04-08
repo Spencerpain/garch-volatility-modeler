@@ -3,6 +3,8 @@
 A professional volatility forecasting and risk modeling tool built in Python.
 Implements GARCH(1,1), GJR-GARCH, EGARCH, DCC-GARCH, and a full VaR backtesting framework.
 
+**Live app:** [garch-volatility-modeler.streamlit.app](https://garch-volatility-modeler-atpkkck8d2ophlv9p9myhf.streamlit.app/)
+
 ---
 
 ## What This Is
